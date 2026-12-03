@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adam Hofstaedter | Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- html2pdf.js turns the page into a downloadable PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+</head>
+<body>
+    <!-- Top nav -->
+    <nav class="nav">
+        <a href="#top" class="nav-logo">AH</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="pdf-btn" class="btn btn-small" type="button">Download PDF</button>
+            <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </nav>
+
+    <div id="resume">
+        <!-- Header Section -->
+        <header id="top">
+            <h1>Adam Hofstaedter</h1>
+            <h2>Enterprise Technology Integration Student &amp; Aspiring Tech Sales Professional</h2>
+            <p>University Park, PA &middot; Penn State University</p>
+        </header>
+
+        <!-- About Me Section -->
+        <section class="about-section" id="about">
+            <h2 class="section-title">Hey, I'm Adam</h2>
+            <div class="about-content">
+                <img src="profile.jpeg" alt="Adam Hofstaedter" class="profile-pic">
+                <div class="about-text">
+                    <p>I'm a senior at Penn State studying Enterprise Technology Integration with a focus in Cybersecurity Operations and Analytics. I graduate in December 2027.</p>
+                    <p>I like the tech side, but I like the people side even more. I spent four years reselling sneakers and worked retail at Crocs, so I know how to talk to customers and close a sale. That's why I'm aiming for a career in tech sales, where I can explain technology to people and help them pick the right fit.</p>
+                    <p>Outside of class I'm involved in THON and Delta Sigma Phi. In my free time I'm usually on the golf course, snowboarding, reading, or watching Philly sports.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience-section" id="experience">
+            <h2 class="section-title">Experience</h2>
+            <p class="hint">Click a role to learn more.</p>
+            <div class="timeline">
+                <div class="job" data-company="the self-storage company">
+                    <h3>Project Management Intern</h3>
+                    <span class="company">Budget Self Store and Lock
+                    </span>
+                    <ul>
+                        <li>Managed 52 real estate sites</li>
+                        <li>Led a team of two</li>
+                    </ul>
+                </div>
+                <div class="job" data-company="the self-storage company">
+                    <h3>Maintenance Intern</h3>
+                    <span class="company">Budget Self Store and Lock</span>
+                    <ul>
+                        <li>Kept storage facilities in good working shape</li>
+                    </ul>
+                </div>
+                <div class="job" data-company="Crocs">
+                    <h3>Sales Associate</h3>
+                    <span class="company">Crocs &middot; Summer 2023</span>
+                    <ul>
+                        <li>Helped customers find the right products and made sales on the floor</li>
+                    </ul>
+                </div>
+                <div class="job" data-company="my sneaker reselling business">
+                    <h3>Sneaker Reseller</h3>
+                    <span class="company">Self-Employed &middot; 4 years</span>
+                    <ul>
+                        <li>Ran my own reselling business, from buying stock to pricing and selling</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="sub-title">Leadership &amp; Involvement</h3>
+            <ul class="leadership">
+                <li><strong>THON</strong> &ndash; Fundraise and help set up events. Organized a summer pickleball tournament with my family that raised $700.</li>
+                <li><strong>Delta Sigma Phi</strong> &ndash; Fraternity member</li>
+                <li><strong>High School Athletics</strong> &ndash; Captain of varsity lacrosse and varsity tennis</li>
+            </ul>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill"><span>SQL</span><div class="bar"><div class="fill" data-level="70"></div></div></div>
+                <div class="skill"><span>Data Integration</span><div class="bar"><div class="fill" data-level="75"></div></div></div>
+                <div class="skill"><span>Data Security</span><div class="bar"><div class="fill" data-level="80"></div></div></div>
+                <div class="skill"><span>Prompt Engineering &amp; AI</span><div class="bar"><div class="fill" data-level="88"></div></div></div>
+                <div class="skill"><span>Automation</span><div class="bar"><div class="fill" data-level="70"></div></div></div>
+                <div class="skill"><span>Customer Sales</span><div class="bar"><div class="fill" data-level="92"></div></div></div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>AI Job Application Helper</h3>
+                    <p>A local website that uses AI to tailor my resume and write a cover letter for each job posting I paste in. It saves time and helps each application match what the employer is looking for.</p>
+                </div>
+                <div class="card">
+                    <h3>NLNB Risk Assessment Tool</h3>
+                    <p>A semester-long team case study for ETI 302. Our team built out a risk assessment tool for a bank and presented our findings and recommendations.</p>
+                </div>
+                <div class="card">
+                    <h3>OSINT &amp; Social Engineering</h3>
+                    <p>A group presentation on how attackers use open-source intelligence to plan social engineering attacks, and what people and companies can do to protect themselves.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <form id="contact-form" novalidate>
+            <input type="text" id="name" placeholder="Your name">
+            <input type="email" id="email" placeholder="Your email">
+            <textarea id="message" rows="4" placeholder="Your message"></textarea>
+            <button type="submit" class="btn">Send</button>
+            <p id="form-msg" class="form-msg"></p>
+        </form>
+
+        <div class="links-container">
+            <!-- TODO: replace # with your LinkedIn profile URL -->
+            <a class="link-item" href="www.linkedin.com/in/adam-hofstaedter-1457732a8" target="_blank" rel="noopener">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="circle-image">
+                <p>LinkedIn</p>
+            </a>
+            <a class="link-item" href="https://github.com/ahofstaedter-yit" target="_blank" rel="noopener">
+                <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="circle-image">
+                <p>GitHub</p>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Adam Hofstaedter</p>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
